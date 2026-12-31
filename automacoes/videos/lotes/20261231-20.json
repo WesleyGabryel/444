@@ -1,0 +1,545 @@
+{
+  "horario": "2026-12-31T20:00:00-04:00",
+  "videos": [
+    {
+      "id": "20261231-20-ig1",
+      "arquivo": "GS_20261231_20_ig1.mp4",
+      "titulo": "A última uva",
+      "destino": "instagram_reels",
+      "conta": "@GiroSoltoOficial",
+      "infantil": false,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "O salto da ceia direto pro mar. 🍇🌊\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#Uva #Reveillon #HumorBrasileiro #Ceia #Animacao3D",
+      "hashtags": [
+        "#Uva",
+        "#Reveillon",
+        "#HumorBrasileiro",
+        "#Ceia",
+        "#Animacao3D"
+      ],
+      "tags": [
+        "Uva",
+        "Reveillon",
+        "HumorBrasileiro",
+        "Ceia",
+        "Animacao3D"
+      ],
+      "fontes": [
+        "https://ttanon.com/%40frutasiaoficial",
+        "https://trends.google.com/trending?geo=BR&hours=24"
+      ],
+      "gancho_2s": "Faltava só uma uva.",
+      "roteiro": [
+        "Faltava só uma uva.",
+        "Na hora da contagem, ela pulou.",
+        "E foi passar a virada na praia!"
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. A última uva. Faltava só uma uva. Na hora da contagem, ela pulou. E foi passar a virada na praia! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+    },
+    {
+      "id": "20261231-20-ig2",
+      "arquivo": "GS_20261231_20_ig2.mp4",
+      "titulo": "O gato e a Lua",
+      "destino": "instagram_reels",
+      "conta": "@GiroSoltoOficial",
+      "infantil": false,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "Quem deixou esse novelo no céu? 🐈🌙\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#Gato #Lua #HumorFelino #Virada #Animacao",
+      "hashtags": [
+        "#Gato",
+        "#Lua",
+        "#HumorFelino",
+        "#Virada",
+        "#Animacao"
+      ],
+      "tags": [
+        "Gato",
+        "Lua",
+        "HumorFelino",
+        "Virada",
+        "Animacao"
+      ],
+      "fontes": [
+        "https://www.veedio.co/trending/tiktok/ai-animals",
+        "https://trends.google.com/trending?geo=BR&hours=24"
+      ],
+      "gancho_2s": "O gato jurou que era lã.",
+      "roteiro": [
+        "O gato jurou que era lã.",
+        "Deu uma patada na lua.",
+        "E desenrolou a noite inteira!"
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. O gato e a Lua. O gato jurou que era lã. Deu uma patada na lua. E desenrolou a noite inteira! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+    },
+    {
+      "id": "20261231-20-ig3",
+      "arquivo": "GS_20261231_20_ig3.mp4",
+      "titulo": "A última pipoca",
+      "destino": "instagram_reels",
+      "conta": "@GiroSoltoOficial",
+      "infantil": false,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "O milho que guardou o melhor pro final. 🍿✨\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#Pipoca #FogosDeArtificio #AnoNovo #Cinema #Humor",
+      "hashtags": [
+        "#Pipoca",
+        "#FogosDeArtificio",
+        "#AnoNovo",
+        "#Cinema",
+        "#Humor"
+      ],
+      "tags": [
+        "Pipoca",
+        "FogosDeArtificio",
+        "AnoNovo",
+        "Cinema",
+        "Humor"
+      ],
+      "fontes": [
+        "https://www.nossocla.com.br/trends/edicao/2026-12-31",
+        "https://trends.google.com/trending?geo=BR&hours=24"
+      ],
+      "gancho_2s": "Todo mundo estourou.",
+      "roteiro": [
+        "Todo mundo estourou.",
+        "Só uma ficou pra contar até três.",
+        "Ela virou a festa toda!"
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. A última pipoca. Todo mundo estourou. Só uma ficou pra contar até três. Ela virou a festa toda! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+    },
+    {
+      "id": "20261231-20-ig4",
+      "arquivo": "GS_20261231_20_ig4.mp4",
+      "titulo": "Um calor de derreter",
+      "destino": "instagram_reels",
+      "conta": "@GiroSoltoOficial",
+      "infantil": false,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "O verão brasileiro pediu reforço. ☀️🧊\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#Verao #Calor #HumorBR #Sol #FimDeAno",
+      "hashtags": [
+        "#Verao",
+        "#Calor",
+        "#HumorBR",
+        "#Sol",
+        "#FimDeAno"
+      ],
+      "tags": [
+        "Verao",
+        "Calor",
+        "HumorBR",
+        "Sol",
+        "FimDeAno"
+      ],
+      "fontes": [
+        "https://www.nossocla.com.br/trends/edicao/2026-12-31",
+        "https://trends.google.com/trending?geo=BR&hours=24"
+      ],
+      "gancho_2s": "O sol pediu gelo.",
+      "roteiro": [
+        "O sol pediu gelo.",
+        "O gelo trouxe um ventilador.",
+        "Agora o sol tá de cachecol!"
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. Um calor de derreter. O sol pediu gelo. O gelo trouxe um ventilador. Agora o sol tá de cachecol! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+    },
+    {
+      "id": "20261231-20-ig5",
+      "arquivo": "GS_20261231_20_ig5.mp4",
+      "titulo": "Férias do despertador",
+      "destino": "instagram_reels",
+      "conta": "@GiroSoltoOficial",
+      "infantil": false,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "Até ele cansou de acordar cedo. ⏰🏖️\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#Ferias #Despertador #Sono #Comedia #Descanso",
+      "hashtags": [
+        "#Ferias",
+        "#Despertador",
+        "#Sono",
+        "#Comedia",
+        "#Descanso"
+      ],
+      "tags": [
+        "Ferias",
+        "Despertador",
+        "Sono",
+        "Comedia",
+        "Descanso"
+      ],
+      "fontes": [
+        "https://sourcevine.io/tools/tiktok-trending-hashtags/brazil/",
+        "https://trends.google.com/trending?geo=BR&hours=24"
+      ],
+      "gancho_2s": "O alarme tocou sozinho.",
+      "roteiro": [
+        "O alarme tocou sozinho.",
+        "Ninguém veio desligar.",
+        "Então ele tirou férias também!"
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. Férias do despertador. O alarme tocou sozinho. Ninguém veio desligar. Então ele tirou férias também! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+    },
+    {
+      "id": "20261231-20-tt1",
+      "arquivo": "GS_20261231_20_tt1.mp4",
+      "titulo": "Sete ondas ao contrário",
+      "destino": "tiktok",
+      "conta": "@GiroSoltoOficial",
+      "infantil": false,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "A capivara encontrou um atalho. 🌊😂\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#Capivara #SeteOndas #Praia #AnoNovo #Humor",
+      "hashtags": [
+        "#Capivara",
+        "#SeteOndas",
+        "#Praia",
+        "#AnoNovo",
+        "#Humor"
+      ],
+      "tags": [
+        "Capivara",
+        "SeteOndas",
+        "Praia",
+        "AnoNovo",
+        "Humor"
+      ],
+      "fontes": [
+        "https://www.veedio.co/trending/tiktok/ai-animals",
+        "https://trends.google.com/trending?geo=BR&hours=24"
+      ],
+      "gancho_2s": "Ele ia pular sete ondas.",
+      "roteiro": [
+        "Ele ia pular sete ondas.",
+        "Mas ficou parado na areia.",
+        "E as ondas pularam por cima!"
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. Sete ondas ao contrário. Ele ia pular sete ondas. Mas ficou parado na areia. E as ondas pularam por cima! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+    },
+    {
+      "id": "20261231-20-tt2",
+      "arquivo": "GS_20261231_20_tt2.mp4",
+      "titulo": "O pedido do peixinho",
+      "destino": "tiktok",
+      "conta": "@GiroSoltoOficial",
+      "infantil": false,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "O pedido mais bonito da noite. 🐠⭐\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#FundoDoMar #Estrela #Desejo #Bolhas #Magia",
+      "hashtags": [
+        "#FundoDoMar",
+        "#Estrela",
+        "#Desejo",
+        "#Bolhas",
+        "#Magia"
+      ],
+      "tags": [
+        "FundoDoMar",
+        "Estrela",
+        "Desejo",
+        "Bolhas",
+        "Magia"
+      ],
+      "fontes": [
+        "https://sourcevine.io/tools/tiktok-trending-hashtags/brazil/",
+        "https://trends.google.com/trending?geo=BR&hours=24"
+      ],
+      "gancho_2s": "Um peixe pediu uma estrela.",
+      "roteiro": [
+        "Um peixe pediu uma estrela.",
+        "Fez uma bolha gigante.",
+        "E levou o céu pro fundo do mar!"
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. O pedido do peixinho. Um peixe pediu uma estrela. Fez uma bolha gigante. E levou o céu pro fundo do mar! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+    },
+    {
+      "id": "20261231-20-tt3",
+      "arquivo": "GS_20261231_20_tt3.mp4",
+      "titulo": "Abraço de meia-noite",
+      "destino": "tiktok",
+      "conta": "@GiroSoltoOficial",
+      "infantil": false,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "Tudo pronto pro abraço da virada. 🌵💚\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#Cacto #Abraco #ViradaDoAno #Fofo #Comedia",
+      "hashtags": [
+        "#Cacto",
+        "#Abraco",
+        "#ViradaDoAno",
+        "#Fofo",
+        "#Comedia"
+      ],
+      "tags": [
+        "Cacto",
+        "Abraco",
+        "ViradaDoAno",
+        "Fofo",
+        "Comedia"
+      ],
+      "fontes": [
+        "https://www.nossocla.com.br/trends/edicao/2026-12-31",
+        "https://trends.google.com/trending?geo=BR&hours=24"
+      ],
+      "gancho_2s": "Ninguém abraçou o cacto.",
+      "roteiro": [
+        "Ninguém abraçou o cacto.",
+        "Ele arrumou uma solução.",
+        "Vestiu uma almofada!"
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. Abraço de meia-noite. Ninguém abraçou o cacto. Ele arrumou uma solução. Vestiu uma almofada! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+    },
+    {
+      "id": "20261231-20-tt4",
+      "arquivo": "GS_20261231_20_tt4.mp4",
+      "titulo": "Tá chovendo confete",
+      "destino": "tiktok",
+      "conta": "@GiroSoltoOficial",
+      "infantil": false,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "O céu também entrou na festa. ☁️🎉\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#Confete #Festa #Espirro #AnoNovo #HumorBR",
+      "hashtags": [
+        "#Confete",
+        "#Festa",
+        "#Espirro",
+        "#AnoNovo",
+        "#HumorBR"
+      ],
+      "tags": [
+        "Confete",
+        "Festa",
+        "Espirro",
+        "AnoNovo",
+        "HumorBR"
+      ],
+      "fontes": [
+        "https://sourcevine.io/tools/tiktok-trending-hashtags/brazil/",
+        "https://trends.google.com/trending?geo=BR&hours=24"
+      ],
+      "gancho_2s": "A nuvem tentou espirrar.",
+      "roteiro": [
+        "A nuvem tentou espirrar.",
+        "Prendeu o ar mais um pouco.",
+        "E fez chover confete!"
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. Tá chovendo confete. A nuvem tentou espirrar. Prendeu o ar mais um pouco. E fez chover confete! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+    },
+    {
+      "id": "20261231-20-tt5",
+      "arquivo": "GS_20261231_20_tt5.mp4",
+      "titulo": "O primeiro treino",
+      "destino": "tiktok",
+      "conta": "@GiroSoltoOficial",
+      "infantil": false,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "Já cumpriu a meta de janeiro. 🐹💨\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#Hamster #MetasDeAnoNovo #Corrida #Humor #Pet",
+      "hashtags": [
+        "#Hamster",
+        "#MetasDeAnoNovo",
+        "#Corrida",
+        "#Humor",
+        "#Pet"
+      ],
+      "tags": [
+        "Hamster",
+        "MetasDeAnoNovo",
+        "Corrida",
+        "Humor",
+        "Pet"
+      ],
+      "fontes": [
+        "https://www.veedio.co/trending/tiktok/ai-animals",
+        "https://trends.google.com/trending?geo=BR&hours=24"
+      ],
+      "gancho_2s": "O hamster prometeu correr.",
+      "roteiro": [
+        "O hamster prometeu correr.",
+        "Acelerou tanto a rodinha...",
+        "Que entrou no ano que vem!"
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. O primeiro treino. O hamster prometeu correr. Acelerou tanto a rodinha... Que entrou no ano que vem! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+    },
+    {
+      "id": "20261231-20-yt1",
+      "arquivo": "GS_20261231_20_yt1.mp4",
+      "titulo": "Lila e as borboletas | Turma Zumbidu",
+      "destino": "youtube_shorts",
+      "conta": "Turma Zumbidu",
+      "infantil": true,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "Lila e as cores das asas. 🦊🦋\nTurma Zumbidu 🐧\nAnimação original criada com auxílio de IA.\n#TurmaZumbidu #Raposa #Cores #Borboletas #Shorts",
+      "hashtags": [
+        "#TurmaZumbidu",
+        "#Raposa",
+        "#Cores",
+        "#Borboletas",
+        "#Shorts"
+      ],
+      "tags": [
+        "TurmaZumbidu",
+        "Raposa",
+        "Cores",
+        "Borboletas",
+        "Shorts"
+      ],
+      "fontes": [
+        "https://www.youtube.com/channel/UCQKOIkxdbj-xZjy54-t0vwQ"
+      ],
+      "gancho_2s": "Lila acompanha uma borboleta com os olhos.",
+      "roteiro": [
+        "Lila acompanha uma borboleta com os olhos.",
+        "Duas asas viram quatro.",
+        "As borboletas pousam nas orelhas."
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. Lila e as borboletas. Lila acompanha uma borboleta com os olhos. Duas asas viram quatro. As borboletas pousam nas orelhas. Sem texto, música ou voz. Efeitos infantis a cada gesto.",
+      "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
+    },
+    {
+      "id": "20261231-20-yt2",
+      "arquivo": "GS_20261231_20_yt2.mp4",
+      "titulo": "O banho do Zumbidu | Turma Zumbidu",
+      "destino": "youtube_shorts",
+      "conta": "Turma Zumbidu",
+      "infantil": true,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "Um banho cheio de bolhas. 🐧🫧\nTurma Zumbidu 🐧\nAnimação original criada com auxílio de IA.\n#TurmaZumbidu #Banho #Bolhas #Pinguim #Shorts",
+      "hashtags": [
+        "#TurmaZumbidu",
+        "#Banho",
+        "#Bolhas",
+        "#Pinguim",
+        "#Shorts"
+      ],
+      "tags": [
+        "TurmaZumbidu",
+        "Banho",
+        "Bolhas",
+        "Pinguim",
+        "Shorts"
+      ],
+      "fontes": [
+        "https://www.youtube.com/channel/UCQKOIkxdbj-xZjy54-t0vwQ"
+      ],
+      "gancho_2s": "Zumbidu se equilibra em uma banheira.",
+      "roteiro": [
+        "Zumbidu se equilibra em uma banheira.",
+        "Bolhas sobem e estouram.",
+        "A espuma vira uma coroa."
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. O banho do Zumbidu. Zumbidu se equilibra em uma banheira. Bolhas sobem e estouram. A espuma vira uma coroa. Sem texto, música ou voz. Efeitos infantis a cada gesto.",
+      "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
+    },
+    {
+      "id": "20261231-20-yt3",
+      "arquivo": "GS_20261231_20_yt3.mp4",
+      "titulo": "Bia e o jardim | Turma Zumbidu",
+      "destino": "youtube_shorts",
+      "conta": "Turma Zumbidu",
+      "infantil": true,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "Quantas flores se abriram? 🐝🌼\nTurma Zumbidu 🐧\nAnimação original criada com auxílio de IA.\n#TurmaZumbidu #Abelha #Flores #Jardim #Shorts",
+      "hashtags": [
+        "#TurmaZumbidu",
+        "#Abelha",
+        "#Flores",
+        "#Jardim",
+        "#Shorts"
+      ],
+      "tags": [
+        "TurmaZumbidu",
+        "Abelha",
+        "Flores",
+        "Jardim",
+        "Shorts"
+      ],
+      "fontes": [
+        "https://www.youtube.com/channel/UCQKOIkxdbj-xZjy54-t0vwQ"
+      ],
+      "gancho_2s": "Bia voa entre botões fechados.",
+      "roteiro": [
+        "Bia voa entre botões fechados.",
+        "Cada toque abre uma flor.",
+        "O jardim balança inteiro."
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. Bia e o jardim. Bia voa entre botões fechados. Cada toque abre uma flor. O jardim balança inteiro. Sem texto, música ou voz. Efeitos infantis a cada gesto.",
+      "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
+    },
+    {
+      "id": "20261231-20-yt4",
+      "arquivo": "GS_20261231_20_yt4.mp4",
+      "titulo": "O casco do Tito | Turma Zumbidu",
+      "destino": "youtube_shorts",
+      "conta": "Turma Zumbidu",
+      "infantil": true,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "Tito brinca na chuva. 🐢💧\nTurma Zumbidu 🐧\nAnimação original criada com auxílio de IA.\n#TurmaZumbidu #Tartaruga #Chuva #Cores #Shorts",
+      "hashtags": [
+        "#TurmaZumbidu",
+        "#Tartaruga",
+        "#Chuva",
+        "#Cores",
+        "#Shorts"
+      ],
+      "tags": [
+        "TurmaZumbidu",
+        "Tartaruga",
+        "Chuva",
+        "Cores",
+        "Shorts"
+      ],
+      "fontes": [
+        "https://www.youtube.com/channel/UCQKOIkxdbj-xZjy54-t0vwQ"
+      ],
+      "gancho_2s": "Tito estica o pescoço.",
+      "roteiro": [
+        "Tito estica o pescoço.",
+        "Gotas caem sobre o casco.",
+        "As manchas se iluminam em sequência."
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. O casco do Tito. Tito estica o pescoço. Gotas caem sobre o casco. As manchas se iluminam em sequência. Sem texto, música ou voz. Efeitos infantis a cada gesto.",
+      "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
+    },
+    {
+      "id": "20261231-20-yt5",
+      "arquivo": "GS_20261231_20_yt5.mp4",
+      "titulo": "Nina e o novelo | Turma Zumbidu",
+      "destino": "youtube_shorts",
+      "conta": "Turma Zumbidu",
+      "infantil": true,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "Uma brincadeira de ida e volta. 🐱🧶\nTurma Zumbidu 🐧\nAnimação original criada com auxílio de IA.\n#TurmaZumbidu #Gatinha #Novelo #Movimento #Shorts",
+      "hashtags": [
+        "#TurmaZumbidu",
+        "#Gatinha",
+        "#Novelo",
+        "#Movimento",
+        "#Shorts"
+      ],
+      "tags": [
+        "TurmaZumbidu",
+        "Gatinha",
+        "Novelo",
+        "Movimento",
+        "Shorts"
+      ],
+      "fontes": [
+        "https://www.youtube.com/channel/UCQKOIkxdbj-xZjy54-t0vwQ"
+      ],
+      "gancho_2s": "Nina espia um novelo.",
+      "roteiro": [
+        "Nina espia um novelo.",
+        "As patinhas empurram a lã.",
+        "O novelo volta e faz cócegas."
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. Nina e o novelo. Nina espia um novelo. As patinhas empurram a lã. O novelo volta e faz cócegas. Sem texto, música ou voz. Efeitos infantis a cada gesto.",
+      "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
+    }
+  ]
+}
