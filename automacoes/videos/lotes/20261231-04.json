@@ -108,9 +108,10 @@
         "https://help.openai.com/pt-br/articles/9275245-chatgpt-free-tier-faq"
       ],
       "infantil": false,
-      "estado": "enviando",
+      "estado": "publicado",
       "arquivo": "GS_20261231_04_ig3.mp4",
-      "conteudo_ia": true
+      "conteudo_ia": true,
+      "confirmacao": "https://www.instagram.com/reel/DhmxAYtvgRS/"
     },
     {
       "id": "20261231-04-ig4",
