@@ -434,7 +434,9 @@
       "estado": "enviando",
       "arquivo": "GS_20261231_04_yt2.mp4",
       "conteudo_ia": true,
-      "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
+      "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ",
+      "confirmacao": "https://youtube.com/shorts/E7u1ebB8HDA",
+      "motivo": "Arquivo enviado ao Studio; verificação em andamento, não publicado. Não reenviar; reconciliar o mesmo ID."
     },
     {
       "id": "20261231-04-yt3",
