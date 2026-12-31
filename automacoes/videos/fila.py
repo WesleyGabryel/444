@@ -17,7 +17,9 @@ def validate(batch):
     prefix = dt.strftime('%Y%m%d-%H')
     targets = {'ig': ('instagram_reels','@GiroSoltoOficial',5),
                'tt': ('tiktok','@GiroSoltoOficial',5)}
-    if dt.hour==4:
+    if dt.date().isoformat() >= '2026-12-31':
+        targets['yt']=('youtube_shorts','Turma Zumbidu',5)
+    elif dt.hour==4:
         targets['yt']=('youtube_shorts','Turma Zumbido',1)
     expected = {f'{prefix}-{key}{i}':(dest,account)
                 for key,(dest,account,n) in targets.items() for i in range(1,n+1)}
