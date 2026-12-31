@@ -1,0 +1,532 @@
+{
+  "horario": "2026-12-31T04:00:00-04:00",
+  "retomar_em": "2026-12-31T04:00:00-04:00",
+  "proximo_id": "20261231-04-ig1",
+  "videos": [
+    {
+      "id": "20261231-04-ig1",
+      "destino": "instagram_reels",
+      "conta": "@GiroSoltoOficial",
+      "titulo": "Anúncio de produto",
+      "gancho_2s": "É térmica mesmo?",
+      "hashtags": [
+        "#Ecommerce",
+        "#CadastroDeProdutos",
+        "#LojaVirtual",
+        "#RendaExtraComIA",
+        "#Marketplace"
+      ],
+      "legenda": "Anúncio de produto com IA • É térmica mesmo? 👀\n\nComando para copiar 👇\nCrie um título de até 55 caracteres para uma garrafa de aço de 500 ml. Não presuma isolamento. Liste à parte os dados ausentes.\n\nConfira o que a loja consegue provar. Ofereça dez títulos revisados.\nExemplo fictício com voz de IA. Use só dados autorizados.\nCurta e siga @girosoltooficial para testar outras ideias.\n\n#Ecommerce #CadastroDeProdutos #LojaVirtual #RendaExtraComIA #Marketplace",
+      "tags": [
+        "Anúncio de produto",
+        "renda extra com IA gratuita",
+        "CadastroDeProdutos"
+      ],
+      "roteiro": [
+        "É térmica mesmo?",
+        "A ficha diz apenas aço.",
+        "Peça à IA um título com material e volume.",
+        "Confira o que a loja consegue provar.",
+        "Ofereça dez títulos revisados."
+      ],
+      "prompt_astra_6_3_ultra": "Vertical 9:16 UHD 2160×3840 a 60 fps. Câmera fluida, luz lateral suave e volume, margens seguras. Cartão em movimento, ilustração vetorial e tipografia em português. Narração BR com legendas por frase, efeitos discretos. Abra com É térmica mesmo? Mostre Aço, 500 ml → Garrafa térmica? → Garrafa de aço • 500 ml. A ficha diz apenas aço. Peça à IA um título com material e volume. Confira o que a loja consegue provar. Ofereça dez títulos revisados.",
+      "fontes": [
+        "https://www.99freelas.com.br/project/cadastro-de-produtos-em-marketplaces-e-olist-794322",
+        "https://help.openai.com/pt-br/articles/9275245-chatgpt-free-tier-faq"
+      ],
+      "infantil": false,
+      "estado": "pendente",
+      "arquivo": "GS_20261231_04_ig1.mp4",
+      "conteudo_ia": true
+    },
+    {
+      "id": "20261231-04-ig2",
+      "destino": "instagram_reels",
+      "conta": "@GiroSoltoOficial",
+      "titulo": "Cortes de podcast",
+      "gancho_2s": "Quanto dura o corte?",
+      "hashtags": [
+        "#CortesDePodcast",
+        "#Legendas",
+        "#EditorDeVideo",
+        "#IAnaPratica",
+        "#PodcastBrasil"
+      ],
+      "legenda": "Cortes de podcast com IA • Quanto dura o corte? 👀\n\nComando para copiar 👇\nDestaque pergunta e resposta completas nesta transcrição com tempos. Preserve ressalvas e indique início e fim. Não invente falas.\n\nConfira a frase no áudio original. Ofereça o corte legendado ao podcast.\nExemplo fictício com voz de IA. Use só dados autorizados.\nCurta e siga @girosoltooficial para testar outras ideias.\n\n#CortesDePodcast #Legendas #EditorDeVideo #IAnaPratica #PodcastBrasil",
+      "tags": [
+        "Cortes de podcast",
+        "renda extra com IA gratuita",
+        "Legendas"
+      ],
+      "roteiro": [
+        "Quanto dura o corte?",
+        "Separe uma fala autorizada.",
+        "Peça à IA um trecho que faça sentido sozinho.",
+        "Confira a frase no áudio original.",
+        "Ofereça o corte legendado ao podcast."
+      ],
+      "prompt_astra_6_3_ultra": "Vertical 9:16 UHD 2160×3840 a 60 fps. Câmera fluida, luz lateral suave e volume, margens seguras. Editor escuro com linha do tempo, cursor, Veja a legenda ↓. Narração BR com legendas por frase, efeitos discretos. Abra com Quanto dura o corte? Mostre 00:08 • Pergunta → 00:20 • Resposta → 12 s de corte. Separe uma fala autorizada. Peça à IA um trecho que faça sentido sozinho. Confira a frase no áudio original. Ofereça o corte legendado ao podcast.",
+      "fontes": [
+        "https://www.workana.com/pt/job/criacao-de-cortes-de-podcast-para-instagram-e-youtube",
+        "https://help.openai.com/pt-br/articles/9275245-chatgpt-free-tier-faq"
+      ],
+      "infantil": false,
+      "estado": "pendente",
+      "arquivo": "GS_20261231_04_ig2.mp4",
+      "conteudo_ia": true
+    },
+    {
+      "id": "20261231-04-ig3",
+      "destino": "instagram_reels",
+      "conta": "@GiroSoltoOficial",
+      "titulo": "Currículo com IA",
+      "gancho_2s": "De onde saiu esse cargo?",
+      "hashtags": [
+        "#Curriculo",
+        "#PrimeiroEmprego",
+        "#RevisaoDeTexto",
+        "#IAnoTrabalho",
+        "#FreelancerBrasil"
+      ],
+      "legenda": "Currículo com IA • De onde saiu esse cargo? 👀\n\nComando para copiar 👇\nReescreva “apoio ao caixa” na primeira pessoa com um verbo de ação. Não acrescente cargo, resultado ou número. Peça confirmação do candidato.\n\nApague cargos que ninguém confirmou. Ofereça a revisão a quem busca vaga.\nExemplo fictício com voz de IA. Use só dados autorizados.\nCurta e siga @girosoltooficial para testar outras ideias.\n\n#Curriculo #PrimeiroEmprego #RevisaoDeTexto #IAnoTrabalho #FreelancerBrasil",
+      "tags": [
+        "Currículo com IA",
+        "renda extra com IA gratuita",
+        "PrimeiroEmprego"
+      ],
+      "roteiro": [
+        "De onde saiu esse cargo?",
+        "O currículo diz apoio ao caixa.",
+        "Peça à IA um verbo e uma tarefa real.",
+        "Apague cargos que ninguém confirmou.",
+        "Ofereça a revisão a quem busca vaga."
+      ],
+      "prompt_astra_6_3_ultra": "Vertical 9:16 UHD 2160×3840 a 60 fps. Câmera fluida, luz lateral suave e volume, margens seguras. Cartão em movimento, ilustração vetorial e tipografia em português. Narração BR com legendas por frase, efeitos discretos. Abra com De onde saiu esse cargo? Mostre Apoio ao caixa → Gerente de loja? → Apoiei o caixa. O currículo diz apoio ao caixa. Peça à IA um verbo e uma tarefa real. Apague cargos que ninguém confirmou. Ofereça a revisão a quem busca vaga.",
+      "fontes": [
+        "https://www.99freelas.com.br/project/criacao-e-otimizacao-de-curriculo-ats-e-perfil-linkedin-767536",
+        "https://help.openai.com/pt-br/articles/9275245-chatgpt-free-tier-faq"
+      ],
+      "infantil": false,
+      "estado": "pendente",
+      "arquivo": "GS_20261231_04_ig3.mp4",
+      "conteudo_ia": true
+    },
+    {
+      "id": "20261231-04-ig4",
+      "destino": "instagram_reels",
+      "conta": "@GiroSoltoOficial",
+      "titulo": "Carrossel para lojas",
+      "gancho_2s": "Três telas com uma foto?",
+      "hashtags": [
+        "#Carrossel",
+        "#Artesanato",
+        "#SocialMedia",
+        "#DesignComIA",
+        "#ConteudoParaLojas"
+      ],
+      "legenda": "Carrossel para lojas com IA • Três telas com uma foto? 👀\n\nComando para copiar 👇\nCom os dados vaso azul, altura 12 cm, encomenda na loja, escreva três telas de até cinco palavras. Uma para a peça, uma para a medida e uma para o pedido.\n\nConfira a medida com a artesã. Ofereça o carrossel à loja.\nExemplo fictício com voz de IA. Use só dados autorizados.\nCurta e siga @girosoltooficial para testar outras ideias.\n\n#Carrossel #Artesanato #SocialMedia #DesignComIA #ConteudoParaLojas",
+      "tags": [
+        "Carrossel para lojas",
+        "renda extra com IA gratuita",
+        "Artesanato"
+      ],
+      "roteiro": [
+        "Três telas com uma foto?",
+        "Use uma imagem própria da peça.",
+        "Peça à IA três títulos curtos.",
+        "Confira a medida com a artesã.",
+        "Ofereça o carrossel à loja."
+      ],
+      "prompt_astra_6_3_ultra": "Vertical 9:16 UHD 2160×3840 a 60 fps. Câmera fluida, luz lateral suave e volume, margens seguras. Cartão em movimento, ilustração vetorial e tipografia em português. Narração BR com legendas por frase, efeitos discretos. Abra com Três telas com uma foto? Mostre Vaso azul → Altura de 12 cm → Encomende na loja. Use uma imagem própria da peça. Peça à IA três títulos curtos. Confira a medida com a artesã. Ofereça o carrossel à loja.",
+      "fontes": [
+        "https://www.workana.com/job/gestor-de-redes-sociais-e-designer-para-criacao-de-conteudo-atrativo",
+        "https://help.openai.com/pt-br/articles/9275245-chatgpt-free-tier-faq"
+      ],
+      "infantil": false,
+      "estado": "pendente",
+      "arquivo": "GS_20261231_04_ig4.mp4",
+      "conteudo_ia": true
+    },
+    {
+      "id": "20261231-04-ig5",
+      "destino": "instagram_reels",
+      "conta": "@GiroSoltoOficial",
+      "titulo": "Assunto de e-mail",
+      "gancho_2s": "Quem prometeu desconto?",
+      "hashtags": [
+        "#EmailMarketing",
+        "#Copywriting",
+        "#Newsletter",
+        "#LojaOnline",
+        "#EscritaComIA"
+      ],
+      "legenda": "Assunto de e-mail com IA • Quem prometeu desconto? 👀\n\nComando para copiar 👇\nCrie dois assuntos de e-mail com até 30 caracteres para lançar a coleção Solar. Não inclua preços ou descontos. Conte os caracteres.\n\nTeste a leitura no celular. Entregue as duas opções à loja.\nExemplo fictício com voz de IA. Use só dados autorizados.\nCurta e siga @girosoltooficial para testar outras ideias.\n\n#EmailMarketing #Copywriting #Newsletter #LojaOnline #EscritaComIA",
+      "tags": [
+        "Assunto de e-mail",
+        "renda extra com IA gratuita",
+        "Copywriting"
+      ],
+      "roteiro": [
+        "Quem prometeu desconto?",
+        "A loja só anunciou uma coleção.",
+        "Peça à IA dois assuntos sem promoção.",
+        "Teste a leitura no celular.",
+        "Entregue as duas opções à loja."
+      ],
+      "prompt_astra_6_3_ultra": "Vertical 9:16 UHD 2160×3840 a 60 fps. Câmera fluida, luz lateral suave e volume, margens seguras. Cartão em movimento, ilustração vetorial e tipografia em português. Narração BR com legendas por frase, efeitos discretos. Abra com Quem prometeu desconto? Mostre Coleção Solar → Metade do preço? → Conheça a linha Solar. A loja só anunciou uma coleção. Peça à IA dois assuntos sem promoção. Teste a leitura no celular. Entregue as duas opções à loja.",
+      "fontes": [
+        "https://www.workana.com/job/criacao-de-campanha-de-email-marketing-para-apresentar-a-empresa",
+        "https://help.openai.com/pt-br/articles/9275245-chatgpt-free-tier-faq"
+      ],
+      "infantil": false,
+      "estado": "pendente",
+      "arquivo": "GS_20261231_04_ig5.mp4",
+      "conteudo_ia": true
+    },
+    {
+      "id": "20261231-04-tt1",
+      "destino": "tiktok",
+      "conta": "@GiroSoltoOficial",
+      "titulo": "Planilhas com IA",
+      "gancho_2s": "Dois códigos iguais?",
+      "hashtags": [
+        "#Planilhas",
+        "#Estoque",
+        "#CadastroDeProdutos",
+        "#RendaExtraComIA",
+        "#Dados"
+      ],
+      "legenda": "Planilhas com IA • Dois códigos iguais? 👀\n\nComando para copiar 👇\nCompare os códigos como texto, preservando zeros à esquerda. Sinalize possíveis duplicatas em uma coluna de revisão e mantenha todas as linhas originais.\n\nMarque a dúvida sem apagar linhas. Ofereça a conferência ao lojista.\nExemplo fictício com voz de IA. Use só dados autorizados.\nCurta e siga @girosoltooficial para testar outras ideias.\n\n#Planilhas #Estoque #CadastroDeProdutos #RendaExtraComIA #Dados",
+      "tags": [
+        "Planilhas com IA",
+        "renda extra com IA gratuita",
+        "Estoque"
+      ],
+      "roteiro": [
+        "Dois códigos iguais?",
+        "O zero da esquerda pode importar.",
+        "Peça à IA para comparar como texto.",
+        "Marque a dúvida sem apagar linhas.",
+        "Ofereça a conferência ao lojista."
+      ],
+      "prompt_astra_6_3_ultra": "Vertical 9:16 UHD 2160×3840 a 60 fps. Câmera fluida, luz lateral suave e volume, margens seguras. Cartão em movimento, ilustração vetorial e tipografia em português. Narração BR com legendas por frase, efeitos discretos. Abra com Dois códigos iguais? Mostre 0012 → 12 → Revisar os dois. O zero da esquerda pode importar. Peça à IA para comparar como texto. Marque a dúvida sem apagar linhas. Ofereça a conferência ao lojista.",
+      "fontes": [
+        "https://www.99freelas.com.br/project/organizacao-de-skus-no-phibo-para-integracao-com-upseller-785844",
+        "https://help.openai.com/pt-br/articles/9275245-chatgpt-free-tier-faq"
+      ],
+      "infantil": false,
+      "estado": "pendente",
+      "arquivo": "GS_20261231_04_tt1.mp4",
+      "conteudo_ia": true
+    },
+    {
+      "id": "20261231-04-tt2",
+      "destino": "tiktok",
+      "conta": "@GiroSoltoOficial",
+      "titulo": "Ata de reunião",
+      "gancho_2s": "Quem ficou com a tarefa?",
+      "hashtags": [
+        "#AssistenteVirtual",
+        "#AtaDeReuniao",
+        "#Produtividade",
+        "#IAnaPratica",
+        "#TrabalhoRemoto"
+      ],
+      "legenda": "Ata de reunião com IA • Quem ficou com a tarefa? 👀\n\nComando para copiar 👇\nExtraia tarefa, responsável e prazo da frase “Ana envia a arte”. Escreva “a confirmar” onde faltar informação e cite a frase original.\n\nSem data na fala, deixe o prazo em aberto. Ofereça a ata à equipe.\nExemplo fictício com voz de IA. Use só dados autorizados.\nCurta e siga @girosoltooficial para testar outras ideias.\n\n#AssistenteVirtual #AtaDeReuniao #Produtividade #IAnaPratica #TrabalhoRemoto",
+      "tags": [
+        "Ata de reunião",
+        "renda extra com IA gratuita",
+        "AtaDeReuniao"
+      ],
+      "roteiro": [
+        "Quem ficou com a tarefa?",
+        "A fala diz que a Ana envia a arte.",
+        "Peça à IA a tarefa, o nome e o prazo.",
+        "Sem data na fala, deixe o prazo em aberto.",
+        "Ofereça a ata à equipe."
+      ],
+      "prompt_astra_6_3_ultra": "Vertical 9:16 UHD 2160×3840 a 60 fps. Câmera fluida, luz lateral suave e volume, margens seguras. Editor escuro com linha do tempo, cursor, Veja a legenda ↓. Narração BR com legendas por frase, efeitos discretos. Abra com Quem ficou com a tarefa? Mostre Ana envia a arte → Prazo não citado → Ana • Enviar arte. A fala diz que a Ana envia a arte. Peça à IA a tarefa, o nome e o prazo. Sem data na fala, deixe o prazo em aberto. Ofereça a ata à equipe.",
+      "fontes": [
+        "https://www.workana.com/pt/job/transcricao-de-audio-de-reuniao-em-ata",
+        "https://help.openai.com/pt-br/articles/9275245-chatgpt-free-tier-faq"
+      ],
+      "infantil": false,
+      "estado": "pendente",
+      "arquivo": "GS_20261231_04_tt2.mp4",
+      "conteudo_ia": true
+    },
+    {
+      "id": "20261231-04-tt3",
+      "destino": "tiktok",
+      "conta": "@GiroSoltoOficial",
+      "titulo": "Menu em inglês",
+      "gancho_2s": "Suco virou refrigerante?",
+      "hashtags": [
+        "#Ingles",
+        "#Cardapio",
+        "#Traducao",
+        "#Restaurante",
+        "#RendaExtraComIA"
+      ],
+      "legenda": "Menu em inglês com IA • Suco virou refrigerante? 👀\n\nComando para copiar 👇\nMonte duas colunas, português e inglês, para suco de uva e café com leite. Preserve os ingredientes e destaque dúvidas para revisão de uma pessoa fluente.\n\nConfira cada bebida com alguém fluente. Ofereça o menu bilíngue ao café.\nExemplo fictício com voz de IA. Use só dados autorizados.\nCurta e siga @girosoltooficial para testar outras ideias.\n\n#Ingles #Cardapio #Traducao #Restaurante #RendaExtraComIA",
+      "tags": [
+        "Menu em inglês",
+        "renda extra com IA gratuita",
+        "Cardapio"
+      ],
+      "roteiro": [
+        "Suco virou refrigerante?",
+        "O pedido era suco de uva.",
+        "Peça à IA uma tradução lado a lado.",
+        "Confira cada bebida com alguém fluente.",
+        "Ofereça o menu bilíngue ao café."
+      ],
+      "prompt_astra_6_3_ultra": "Vertical 9:16 UHD 2160×3840 a 60 fps. Câmera fluida, luz lateral suave e volume, margens seguras. Cartão em movimento, ilustração vetorial e tipografia em português. Narração BR com legendas por frase, efeitos discretos. Abra com Suco virou refrigerante? Mostre Suco de uva → Grape soda? → Grape juice. O pedido era suco de uva. Peça à IA uma tradução lado a lado. Confira cada bebida com alguém fluente. Ofereça o menu bilíngue ao café.",
+      "fontes": [
+        "https://www.workana.com/pt/job/traducao-profissional-de-menu-de-alimentacao-para-ingles-e-espanhol",
+        "https://help.openai.com/pt-br/articles/9275245-chatgpt-free-tier-faq"
+      ],
+      "infantil": false,
+      "estado": "pendente",
+      "arquivo": "GS_20261231_04_tt3.mp4",
+      "conteudo_ia": true
+    },
+    {
+      "id": "20261231-04-tt4",
+      "destino": "tiktok",
+      "conta": "@GiroSoltoOficial",
+      "titulo": "Respostas para lojas",
+      "gancho_2s": "Como responder mais rápido?",
+      "hashtags": [
+        "#AtendimentoAoCliente",
+        "#PequenosNegocios",
+        "#RespostasRapidas",
+        "#Freelancer",
+        "#InteligenciaArtificial"
+      ],
+      "legenda": "Respostas para lojas com IA • Como responder mais rápido? 👀\n\nComando para copiar 👇\nEscreva duas respostas para “Abre no sábado?” e “Abre no domingo?”. A loja abre sábado das 9h às 12h. No domingo não há informação. Não invente horários.\n\nSe faltar horário, peça confirmação. Ofereça um guia à recepção.\nExemplo fictício com voz de IA. Use só dados autorizados.\nCurta e siga @girosoltooficial para testar outras ideias.\n\n#AtendimentoAoCliente #PequenosNegocios #RespostasRapidas #Freelancer #InteligenciaArtificial",
+      "tags": [
+        "Respostas para lojas",
+        "renda extra com IA gratuita",
+        "PequenosNegocios"
+      ],
+      "roteiro": [
+        "Como responder mais rápido?",
+        "Use os horários oficiais da loja.",
+        "Peça à IA respostas para cada dia.",
+        "Se faltar horário, peça confirmação.",
+        "Ofereça um guia à recepção."
+      ],
+      "prompt_astra_6_3_ultra": "Vertical 9:16 UHD 2160×3840 a 60 fps. Câmera fluida, luz lateral suave e volume, margens seguras. Cartão em movimento, ilustração vetorial e tipografia em português. Narração BR com legendas por frase, efeitos discretos. Abra com Como responder mais rápido? Mostre Sáb • 9h às 12h → Dom • Sem dados → Dom • Vou conferir. Use os horários oficiais da loja. Peça à IA respostas para cada dia. Se faltar horário, peça confirmação. Ofereça um guia à recepção.",
+      "fontes": [
+        "https://www.workana.com/pt/job/desenvolvimento-de-atendente-virtual-com-ia-para-whatsapp-de-pequenos-negocios",
+        "https://help.openai.com/pt-br/articles/9275245-chatgpt-free-tier-faq"
+      ],
+      "infantil": false,
+      "estado": "pendente",
+      "arquivo": "GS_20261231_04_tt4.mp4",
+      "conteudo_ia": true
+    },
+    {
+      "id": "20261231-04-tt5",
+      "destino": "tiktok",
+      "conta": "@GiroSoltoOficial",
+      "titulo": "Roteiro de anúncio",
+      "gancho_2s": "A mochila é impermeável?",
+      "hashtags": [
+        "#Roteiro",
+        "#UGC",
+        "#VideoDeProduto",
+        "#CriacaoComIA",
+        "#RendaExtra"
+      ],
+      "legenda": "Roteiro de anúncio com IA • A mochila é impermeável? 👀\n\nComando para copiar 👇\nCrie três cenas de quatro segundos para uma mochila com dois bolsos. Mostre um uso de cada bolso e evite alegações sobre resistência ou impermeabilidade.\n\nFilme os bolsos com autorização. Ofereça o roteiro à marca.\nExemplo fictício com voz de IA. Use só dados autorizados.\nCurta e siga @girosoltooficial para testar outras ideias.\n\n#Roteiro #UGC #VideoDeProduto #CriacaoComIA #RendaExtra",
+      "tags": [
+        "Roteiro de anúncio",
+        "renda extra com IA gratuita",
+        "UGC"
+      ],
+      "roteiro": [
+        "A mochila é impermeável?",
+        "Só temos prova de dois bolsos.",
+        "Peça à IA três cenas com esse detalhe.",
+        "Filme os bolsos com autorização.",
+        "Ofereça o roteiro à marca."
+      ],
+      "prompt_astra_6_3_ultra": "Vertical 9:16 UHD 2160×3840 a 60 fps. Câmera fluida, luz lateral suave e volume, margens seguras. Cartão em movimento, ilustração vetorial e tipografia em português. Narração BR com legendas por frase, efeitos discretos. Abra com A mochila é impermeável? Mostre Abra a mochila → Guarde a chave → Mostre o segundo. Só temos prova de dois bolsos. Peça à IA três cenas com esse detalhe. Filme os bolsos com autorização. Ofereça o roteiro à marca.",
+      "fontes": [
+        "https://www.workana.com/pt/job/criacao-de-videos-publicitarios-com-ia-para-campanhas-de-meta-ads",
+        "https://help.openai.com/pt-br/articles/9275245-chatgpt-free-tier-faq"
+      ],
+      "infantil": false,
+      "estado": "pendente",
+      "arquivo": "GS_20261231_04_tt5.mp4",
+      "conteudo_ia": true
+    },
+    {
+      "id": "20261231-04-yt1",
+      "destino": "youtube_shorts",
+      "conta": "Turma Zumbidu",
+      "titulo": "Três pulos coloridos",
+      "gancho_2s": "Três bolinhas pulam em sequência",
+      "hashtags": [
+        "#TurmaZumbidu",
+        "#Shorts",
+        "#Contagem",
+        "#Pinguim",
+        "#AnimacaoInfantil"
+      ],
+      "legenda": "Três pulos coloridos 🐧 | Turma Zumbidu\nTrês bolinhas pulam em sequência. Uma brincadeira de observar com o Zumbidu!\n\n#TurmaZumbidu #Shorts #Contagem #Pinguim #AnimacaoInfantil",
+      "tags": [
+        "Contagem",
+        "Zumbidu"
+      ],
+      "roteiro": [
+        "Três bolinhas pulam em sequência",
+        "Reação do pinguim",
+        "Retorno ao quadro inicial"
+      ],
+      "prompt_astra_6_3_ultra": "Vertical 9:16 UHD 2160×3840 a 60 fps. Câmera fluida, luz lateral suave e volume, margens seguras. Zumbidu, pinguim azul original, acabamento acetinado, olhos brilhantes, fundo pastel. Três bolinhas pulam em sequência. Salto de reação, bipes e estalos sincronizados, loop de 8 s sem texto, voz ou música. Público infantil.",
+      "fontes": [
+        "https://www.youtube.com/channel/UCQKOIkxdbj-xZjy54-t0vwQ"
+      ],
+      "infantil": true,
+      "estado": "pendente",
+      "arquivo": "GS_20261231_04_yt1.mp4",
+      "conteudo_ia": true,
+      "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
+    },
+    {
+      "id": "20261231-04-yt2",
+      "destino": "youtube_shorts",
+      "conta": "Turma Zumbidu",
+      "titulo": "Qual ficou maior?",
+      "gancho_2s": "As esferas trocam de tamanho",
+      "hashtags": [
+        "#TurmaZumbidu",
+        "#Shorts",
+        "#Tamanhos",
+        "#Pinguim",
+        "#AnimacaoInfantil"
+      ],
+      "legenda": "Qual ficou maior? 🐧 | Turma Zumbidu\nAs esferas trocam de tamanho. Uma brincadeira de observar com o Zumbidu!\n\n#TurmaZumbidu #Shorts #Tamanhos #Pinguim #AnimacaoInfantil",
+      "tags": [
+        "Tamanhos",
+        "Zumbidu"
+      ],
+      "roteiro": [
+        "As esferas trocam de tamanho",
+        "Reação do pinguim",
+        "Retorno ao quadro inicial"
+      ],
+      "prompt_astra_6_3_ultra": "Vertical 9:16 UHD 2160×3840 a 60 fps. Câmera fluida, luz lateral suave e volume, margens seguras. Zumbidu, pinguim azul original, acabamento acetinado, olhos brilhantes, fundo pastel. As esferas trocam de tamanho. Salto de reação, bipes e estalos sincronizados, loop de 8 s sem texto, voz ou música. Público infantil.",
+      "fontes": [
+        "https://www.youtube.com/channel/UCQKOIkxdbj-xZjy54-t0vwQ"
+      ],
+      "infantil": true,
+      "estado": "pendente",
+      "arquivo": "GS_20261231_04_yt2.mp4",
+      "conteudo_ia": true,
+      "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
+    },
+    {
+      "id": "20261231-04-yt3",
+      "destino": "youtube_shorts",
+      "conta": "Turma Zumbidu",
+      "titulo": "A flor que gira",
+      "gancho_2s": "Seis pétalas giram e alternam cores",
+      "hashtags": [
+        "#TurmaZumbidu",
+        "#Shorts",
+        "#Natureza",
+        "#Pinguim",
+        "#AnimacaoInfantil"
+      ],
+      "legenda": "A flor que gira 🐧 | Turma Zumbidu\nSeis pétalas giram e alternam cores. Uma brincadeira de observar com o Zumbidu!\n\n#TurmaZumbidu #Shorts #Natureza #Pinguim #AnimacaoInfantil",
+      "tags": [
+        "Natureza",
+        "Zumbidu"
+      ],
+      "roteiro": [
+        "Seis pétalas giram e alternam cores",
+        "Reação do pinguim",
+        "Retorno ao quadro inicial"
+      ],
+      "prompt_astra_6_3_ultra": "Vertical 9:16 UHD 2160×3840 a 60 fps. Câmera fluida, luz lateral suave e volume, margens seguras. Zumbidu, pinguim azul original, acabamento acetinado, olhos brilhantes, fundo pastel. Seis pétalas giram e alternam cores. Salto de reação, bipes e estalos sincronizados, loop de 8 s sem texto, voz ou música. Público infantil.",
+      "fontes": [
+        "https://www.youtube.com/channel/UCQKOIkxdbj-xZjy54-t0vwQ"
+      ],
+      "infantil": true,
+      "estado": "pendente",
+      "arquivo": "GS_20261231_04_yt3.mp4",
+      "conteudo_ia": true,
+      "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
+    },
+    {
+      "id": "20261231-04-yt4",
+      "destino": "youtube_shorts",
+      "conta": "Turma Zumbidu",
+      "titulo": "Anéis dançantes",
+      "gancho_2s": "Dois anéis sobem em sentidos opostos",
+      "hashtags": [
+        "#TurmaZumbidu",
+        "#Shorts",
+        "#Movimento",
+        "#Pinguim",
+        "#AnimacaoInfantil"
+      ],
+      "legenda": "Anéis dançantes 🐧 | Turma Zumbidu\nDois anéis sobem em sentidos opostos. Uma brincadeira de observar com o Zumbidu!\n\n#TurmaZumbidu #Shorts #Movimento #Pinguim #AnimacaoInfantil",
+      "tags": [
+        "Movimento",
+        "Zumbidu"
+      ],
+      "roteiro": [
+        "Dois anéis sobem em sentidos opostos",
+        "Reação do pinguim",
+        "Retorno ao quadro inicial"
+      ],
+      "prompt_astra_6_3_ultra": "Vertical 9:16 UHD 2160×3840 a 60 fps. Câmera fluida, luz lateral suave e volume, margens seguras. Zumbidu, pinguim azul original, acabamento acetinado, olhos brilhantes, fundo pastel. Dois anéis sobem em sentidos opostos. Salto de reação, bipes e estalos sincronizados, loop de 8 s sem texto, voz ou música. Público infantil.",
+      "fontes": [
+        "https://www.youtube.com/channel/UCQKOIkxdbj-xZjy54-t0vwQ"
+      ],
+      "infantil": true,
+      "estado": "pendente",
+      "arquivo": "GS_20261231_04_yt4.mp4",
+      "conteudo_ia": true,
+      "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
+    },
+    {
+      "id": "20261231-04-yt5",
+      "destino": "youtube_shorts",
+      "conta": "Turma Zumbidu",
+      "titulo": "Planetas de brinquedo",
+      "gancho_2s": "Cinco esferas orbitam uma estrela",
+      "hashtags": [
+        "#TurmaZumbidu",
+        "#Shorts",
+        "#Cores",
+        "#Pinguim",
+        "#AnimacaoInfantil"
+      ],
+      "legenda": "Planetas de brinquedo 🐧 | Turma Zumbidu\nCinco esferas orbitam uma estrela. Uma brincadeira de observar com o Zumbidu!\n\n#TurmaZumbidu #Shorts #Cores #Pinguim #AnimacaoInfantil",
+      "tags": [
+        "Cores",
+        "Zumbidu"
+      ],
+      "roteiro": [
+        "Cinco esferas orbitam uma estrela",
+        "Reação do pinguim",
+        "Retorno ao quadro inicial"
+      ],
+      "prompt_astra_6_3_ultra": "Vertical 9:16 UHD 2160×3840 a 60 fps. Câmera fluida, luz lateral suave e volume, margens seguras. Zumbidu, pinguim azul original, acabamento acetinado, olhos brilhantes, fundo pastel. Cinco esferas orbitam uma estrela. Salto de reação, bipes e estalos sincronizados, loop de 8 s sem texto, voz ou música. Público infantil.",
+      "fontes": [
+        "https://www.youtube.com/channel/UCQKOIkxdbj-xZjy54-t0vwQ"
+      ],
+      "infantil": true,
+      "estado": "pendente",
+      "arquivo": "GS_20261231_04_yt5.mp4",
+      "conteudo_ia": true,
+      "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
+    }
+  ]
+}
