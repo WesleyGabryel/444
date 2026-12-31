@@ -1,6 +1,6 @@
 {
   "horario": "2026-12-31T04:00:00-04:00",
-  "proximo_id": "20261231-04-tt1",
+  "proximo_id": "20261231-04-yt1",
   "videos": [
     {
       "id": "20261231-04-ig1",
@@ -219,9 +219,10 @@
         "https://help.openai.com/pt-br/articles/9275245-chatgpt-free-tier-faq"
       ],
       "infantil": false,
-      "estado": "enviando",
+      "estado": "publicado",
       "arquivo": "GS_20261231_04_tt1.mp4",
-      "conteudo_ia": true
+      "conteudo_ia": true,
+      "confirmacao": "https://www.tiktok.com/@girosoltooficial/video/7725379095097298177"
     },
     {
       "id": "20261231-04-tt2",
