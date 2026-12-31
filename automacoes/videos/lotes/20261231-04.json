@@ -1,6 +1,6 @@
 {
   "horario": "2026-12-31T04:00:00-04:00",
-  "proximo_id": "20261231-04-ig1",
+  "proximo_id": "20261231-04-ig2",
   "videos": [
     {
       "id": "20261231-04-ig1",
@@ -34,9 +34,10 @@
         "https://help.openai.com/pt-br/articles/9275245-chatgpt-free-tier-faq"
       ],
       "infantil": false,
-      "estado": "enviando",
+      "estado": "publicado",
       "arquivo": "GS_20261231_04_ig1.mp4",
-      "conteudo_ia": true
+      "conteudo_ia": true,
+      "confirmacao": "https://www.instagram.com/reel/DhmwpQAh2yA/"
     },
     {
       "id": "20261231-04-ig2",
