@@ -1,6 +1,6 @@
 # Prompt mestre — Fábrica de Produtos Giro Solto
 
-Versão: 2026-12-30 · revisão 2
+Versão: 2026-12-31 · revisão 3
 Repositório oficial: https://github.com/WesleyGabryel/444
 
 ## Missão
@@ -36,3 +36,7 @@ Começar pela Kiwify. Em seguida, levar os mesmos produtos, uma plataforma por v
 Originalidade, direitos autorais, LGPD, CDC e regras das plataformas. Sem falsas promessas, depoimentos inventados, spam, renda/emagrecimento/cura garantidos.
 O GitHub centraliza o controle e o versionamento. Antes de executar, conferir este prompt, a configuração de horário e controle, e após cada execução atualizar a mesma linha, com produto, nicho, preço, potencial estimado e status reais. Revisar alterações e criar commits apenas quando houver mudança. Nunca inserir credenciais, documentos pessoais, tokens, dados bancários ou material integral destinado a compradores neste repositório público. Preservar conteúdo comercial em armazenamento privado autorizado. Registrar apenas nomes, preços e links comerciais públicos confirmados. Não ativar GitHub Actions pagos nem substituir a automação existente sem integração e autorização. Quando o usuário alterar este prompt ou automação de produtos, salvar a mudança correspondente neste repositório.
 Enviar resumo por horário com nicho, produto, preço, link de venda e link de vídeo ou pendências. Às 18h consolidar horários, produtos criados/publicados, preços, links e ranking estimado dos três melhores, com justificativa e lacunas.
+
+## Divulgação dos produtos no TikTok
+
+Divulgar todos os produtos efetivamente publicados na Kiwify também no TikTok @girosoltooficial, com anúncio vertical original, gancho forte, demonstração realista, preço e endereço de compra válido. Priorizar vídeo próprio para TikTok, distinto dos posts de curiosidades e do Reel. Publicar organicamente sem gastar e identificar conteúdo promocional da própria marca e uso de IA quando aplicável. O plano gratuito do Upload-Post não permite publicar TikTok; usar TikTok Studio diretamente quando sessão autorizada e funcional estiver disponível. Não contratar plano pago. Não anunciar um produto sem link comercial confirmado. Não prometer link na bio quando não houver destino verificado. Preservar links anteriores. Antes de postar, consultar controle/canais.csv (colunas tiktok_video e tiktok_status) e a conta para evitar duplicatas. Registrar URL e visibilidade efetiva, distinguindo enviado/em análise de público. Se bloqueado, guardar material privado e indicar a etapa real. Não republicar os três produtos históricos já divulgados em 31/12/2026.
