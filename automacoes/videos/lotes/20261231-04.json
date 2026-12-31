@@ -1,7 +1,6 @@
 {
   "horario": "2026-12-31T04:00:00-04:00",
-  "retomar_em": "2026-12-31T04:00:00-04:00",
-  "proximo_id": "20261231-04-ig1",
+  "proximo_id": "20261231-04-yt1",
   "videos": [
     {
       "id": "20261231-04-ig1",
@@ -391,7 +390,7 @@
         "https://www.youtube.com/channel/UCQKOIkxdbj-xZjy54-t0vwQ"
       ],
       "infantil": true,
-      "estado": "pronto",
+      "estado": "enviando",
       "arquivo": "GS_20261231_04_yt1.mp4",
       "conteudo_ia": true,
       "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
