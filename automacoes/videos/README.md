@@ -1,6 +1,6 @@
 # Lotes de vídeo de Ariquemes
 
-O agendador do ChatGPT inicia a produção às 04h e 20h locais. O script valida e atualiza o estado localmente. Ele não renderiza vídeos nem chama APIs sociais. A publicação depende da execução do agente e das integrações disponíveis.
+O agendador do ChatGPT inicia a preparação às 01h e 17h locais. A publicação e a conferência ocorrem às 04h e 20h, respectivamente, no horário de Ariquemes (UTC−4). O script valida e atualiza o estado localmente. Ele não renderiza vídeos nem chama APIs sociais. A publicação depende da execução do agente e das integrações disponíveis.
 
 ## Contrato JSON
 
@@ -8,10 +8,10 @@ Use lotes/AAAAMMDD-HH.json, com horario ISO 8601 local incluindo -04:00 e videos
 
 ```json
 {
-  "horario": "2026-12-30T20:00:00-04:00",
+  "horario": "2026-12-31T20:00:00-04:00",
   "videos": [
     {
-      "id": "20261230-20-ig1",
+      "id": "20261231-20-ig1",
       "destino": "instagram_reels",
       "conta": "@GiroSoltoOficial",
       "titulo": "<título>",
@@ -30,7 +30,7 @@ Use lotes/AAAAMMDD-HH.json, com horario ISO 8601 local incluindo -04:00 e videos
 }
 ```
 
-Cada lote exige ig1 a ig5 para instagram_reels e tt1 a tt5 para tiktok, ambos @GiroSoltoOficial. Somente às 04h acrescente yt1 para youtube_shorts, conta Turma Zumbido, infantil true. Prefixe cada ID com AAAAMMDD-HH-. Valide fontes e métricas editorialmente. Nunca use placeholders na produção. Sem fontes disponíveis, registre a falha em Markdown separado.
+Cada lote exige ig1 a ig5 para instagram_reels e tt1 a tt5 para tiktok, ambos @GiroSoltoOficial. A partir de 31/12/2026 inclua também yt1 a yt5 nos dois horários para youtube_shorts, conta Turma Zumbidu, infantil true. Cada lote tem 15 itens. Prefixe cada ID com AAAAMMDD-HH-. Valide fontes e métricas editorialmente. Nunca use placeholders na produção. Sem fontes disponíveis, registre a falha em Markdown separado.
 
 ## Operação e recuperação
 
