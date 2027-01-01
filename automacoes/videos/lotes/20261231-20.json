@@ -194,7 +194,7 @@
       "conta": "@GiroSoltoOficial",
       "infantil": false,
       "conteudo_ia": true,
-      "estado": "enviando",
+      "estado": "publicado",
       "legenda": "A capivara encontrou um atalho. 🌊😂\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#Capivara #SeteOndas #Praia #AnoNovo #Humor",
       "hashtags": [
         "#Capivara",
@@ -220,7 +220,8 @@
         "Mas ficou parado na areia.",
         "E as ondas pularam por cima!"
       ],
-      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. Sete ondas ao contrário. Ele ia pular sete ondas. Mas ficou parado na areia. E as ondas pularam por cima! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. Sete ondas ao contrário. Ele ia pular sete ondas. Mas ficou parado na areia. E as ondas pularam por cima! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa.",
+      "confirmacao": "https://www.tiktok.com/@girosoltooficial/video/7725625660365868295"
     },
     {
       "id": "20261231-20-tt2",
@@ -547,5 +548,5 @@
       "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
     }
   ],
-  "proximo_id": "20261231-20-tt1"
+  "proximo_id": "20261231-20-tt2"
 }
