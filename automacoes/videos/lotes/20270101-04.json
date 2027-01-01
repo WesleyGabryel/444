@@ -1,5 +1,5 @@
 {
-  "proximo_id": "20270101-04-tt3",
+  "proximo_id": "20270101-04-ig4",
   "horario": "2027-01-01T04:00:00-04:00",
   "videos": [
     {
@@ -267,7 +267,7 @@
       "conta": "@GiroSoltoOficial",
       "infantil": false,
       "conteudo_ia": true,
-      "estado": "enviando",
+      "estado": "publicado",
       "legenda": "Marca quem sempre entra na foto sem avisar. 🐸📸\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#FotoEmGrupo #Sapo #Fotografia #Bastidores #Humor",
       "hashtags": [
         "#FotoEmGrupo",
@@ -293,7 +293,8 @@
         "A câmera piscou de novo.",
         "O sapo tava na lente!"
       ],
-      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. A primeira foto. Por que a foto saiu verde? A câmera piscou de novo. O sapo tava na lente! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. A primeira foto. Por que a foto saiu verde? A câmera piscou de novo. O sapo tava na lente! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa.",
+      "confirmacao": "https://www.tiktok.com/@girosoltooficial/video/7725748487517768961"
     },
     {
       "id": "20270101-04-tt4",
