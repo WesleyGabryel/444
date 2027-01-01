@@ -1,5 +1,5 @@
 {
-  "proximo_id": "20270101-04-tt1",
+  "proximo_id": "20270101-04-ig2",
   "horario": "2027-01-01T04:00:00-04:00",
   "videos": [
     {
@@ -191,7 +191,7 @@
       "conta": "@GiroSoltoOficial",
       "infantil": false,
       "conteudo_ia": true,
-      "estado": "enviando",
+      "estado": "publicado",
       "legenda": "Eu no primeiro dia do ano. 🍞😴\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#PrimeiroDiaDoAno #Preguica #HumorBrasileiro #Torrada #BomDia",
       "hashtags": [
         "#PrimeiroDiaDoAno",
@@ -217,7 +217,8 @@
         "O pão espiou a cozinha.",
         "E voltou pra cama!"
       ],
-      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. O pão que não queria acordar. Quem desligou a torradeira? O pão espiou a cozinha. E voltou pra cama! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. O pão que não queria acordar. Quem desligou a torradeira? O pão espiou a cozinha. E voltou pra cama! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa.",
+      "confirmacao": "https://www.tiktok.com/@girosoltooficial/video/7725746443247553844"
     },
     {
       "id": "20270101-04-tt2",
