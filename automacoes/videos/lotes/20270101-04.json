@@ -1,5 +1,5 @@
 {
-  "proximo_id": "20270101-04-yt3",
+  "proximo_id": "20270101-04-ig5",
   "horario": "2027-01-01T04:00:00-04:00",
   "videos": [
     {
@@ -451,7 +451,7 @@
       "conta": "Turma Zumbidu",
       "infantil": true,
       "conteudo_ia": true,
-      "estado": "enviando",
+      "estado": "publicado",
       "legenda": "Pulos macios com Bento. 🐸🍃\nTurma Zumbidu 🐧\nAnimação original criada com auxílio de IA.\n#TurmaZumbidu #Sapo #Lago #Pulos #Shorts",
       "hashtags": [
         "#TurmaZumbidu",
@@ -477,7 +477,8 @@
         "Cada folha afunda e sobe."
       ],
       "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. Bento e as folhas. Bento se agacha. Pula entre três folhas. Cada folha afunda e sobe. Sem texto, música ou voz. Efeitos infantis a cada gesto.",
-      "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
+      "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ",
+      "confirmacao": "https://youtube.com/shorts/YGjOz6QxI_M"
     },
     {
       "id": "20270101-04-yt4",
