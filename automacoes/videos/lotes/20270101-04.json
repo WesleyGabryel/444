@@ -1,0 +1,547 @@
+{
+  "retomar_em": "2027-01-01T04:00:00-04:00",
+  "proximo_id": "20270101-04-ig1",
+  "horario": "2027-01-01T04:00:00-04:00",
+  "videos": [
+    {
+      "id": "20270101-04-ig1",
+      "arquivo": "GS_20270101_04_ig1.mp4",
+      "titulo": "O mergulho do café",
+      "destino": "instagram_reels",
+      "conta": "@GiroSoltoOficial",
+      "infantil": false,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "O primeiro cafezinho de janeiro veio com maré alta. ☕🏄\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#CafeDaManha #AnoNovo #Surfe #HumorBR #Animacao3D",
+      "hashtags": [
+        "#CafeDaManha",
+        "#AnoNovo",
+        "#Surfe",
+        "#HumorBR",
+        "#Animacao3D"
+      ],
+      "tags": [
+        "CafeDaManha",
+        "AnoNovo",
+        "Surfe",
+        "HumorBR",
+        "Animacao3D"
+      ],
+      "fontes": [
+        "https://www.gettktrends.com/tiktok-trends/br",
+        "https://trends.google.com/trending?geo=BR&hours=24"
+      ],
+      "gancho_2s": "O café pulou da xícara.",
+      "roteiro": [
+        "O café pulou da xícara.",
+        "Caiu de volta e fez uma onda.",
+        "Olha quem veio surfando!"
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. O mergulho do café. O café pulou da xícara. Caiu de volta e fez uma onda. Olha quem veio surfando! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+    },
+    {
+      "id": "20270101-04-ig2",
+      "arquivo": "GS_20270101_04_ig2.mp4",
+      "titulo": "Quem roubou o azul?",
+      "destino": "instagram_reels",
+      "conta": "@GiroSoltoOficial",
+      "infantil": false,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "Pedi um look azul e o polvo entendeu estampa. 🐙💙\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#AzulNoAnoNovo #Polvo #Oceano #ArteDigital #Humor",
+      "hashtags": [
+        "#AzulNoAnoNovo",
+        "#Polvo",
+        "#Oceano",
+        "#ArteDigital",
+        "#Humor"
+      ],
+      "tags": [
+        "AzulNoAnoNovo",
+        "Polvo",
+        "Oceano",
+        "ArteDigital",
+        "Humor"
+      ],
+      "fontes": [
+        "https://trends.google.com/trending?geo=BR&hours=24",
+        "https://trends.google.com/trending?geo=BR&hours=24"
+      ],
+      "gancho_2s": "Cadê o azul do céu?",
+      "roteiro": [
+        "Cadê o azul do céu?",
+        "O polvo escondeu a tinta.",
+        "E pintou o mar de bolinhas!"
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. Quem roubou o azul?. Cadê o azul do céu? O polvo escondeu a tinta. E pintou o mar de bolinhas! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+    },
+    {
+      "id": "20270101-04-ig3",
+      "arquivo": "GS_20270101_04_ig3.mp4",
+      "titulo": "O ovo do ano",
+      "destino": "instagram_reels",
+      "conta": "@GiroSoltoOficial",
+      "infantil": false,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "Café da manhã com vista privilegiada. 🍳🌅\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#NascerDoSol #PrimeiroDeJaneiro #CafeDaManha #Ilusao #AnoNovo",
+      "hashtags": [
+        "#NascerDoSol",
+        "#PrimeiroDeJaneiro",
+        "#CafeDaManha",
+        "#Ilusao",
+        "#AnoNovo"
+      ],
+      "tags": [
+        "NascerDoSol",
+        "PrimeiroDeJaneiro",
+        "CafeDaManha",
+        "Ilusao",
+        "AnoNovo"
+      ],
+      "fontes": [
+        "https://later.com/blog/instagram-reels-trends/",
+        "https://trends.google.com/trending?geo=BR&hours=24"
+      ],
+      "gancho_2s": "Quebrou o ovo na frigideira.",
+      "roteiro": [
+        "Quebrou o ovo na frigideira.",
+        "A gema começou a subir.",
+        "Era o primeiro sol do ano!"
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. O ovo do ano. Quebrou o ovo na frigideira. A gema começou a subir. Era o primeiro sol do ano! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+    },
+    {
+      "id": "20270101-04-ig4",
+      "arquivo": "GS_20270101_04_ig4.mp4",
+      "titulo": "O segredo da mala",
+      "destino": "instagram_reels",
+      "conta": "@GiroSoltoOficial",
+      "infantil": false,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "Quem mais viaja com a casa inteira? 🐶🧳\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#Ferias #Cachorro #Viagem #HumorPet #Verao",
+      "hashtags": [
+        "#Ferias",
+        "#Cachorro",
+        "#Viagem",
+        "#HumorPet",
+        "#Verao"
+      ],
+      "tags": [
+        "Ferias",
+        "Cachorro",
+        "Viagem",
+        "HumorPet",
+        "Verao"
+      ],
+      "fontes": [
+        "https://www.veedio.co/trending/tiktok/ai-animals",
+        "https://trends.google.com/trending?geo=BR&hours=24"
+      ],
+      "gancho_2s": "Essa mala tá pulando sozinha.",
+      "roteiro": [
+        "Essa mala tá pulando sozinha.",
+        "O zíper abriu um pouquinho.",
+        "O cachorro já fez as malas!"
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. O segredo da mala. Essa mala tá pulando sozinha. O zíper abriu um pouquinho. O cachorro já fez as malas! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+    },
+    {
+      "id": "20270101-04-ig5",
+      "arquivo": "GS_20270101_04_ig5.mp4",
+      "titulo": "Um pedido bem pequeno",
+      "destino": "instagram_reels",
+      "conta": "@GiroSoltoOficial",
+      "infantil": false,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "Que o seu pedido voe longe. ✨🌱\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#Feliz2027 #Desejos #AnoNovo #Natureza #Magia",
+      "hashtags": [
+        "#Feliz2027",
+        "#Desejos",
+        "#AnoNovo",
+        "#Natureza",
+        "#Magia"
+      ],
+      "tags": [
+        "Feliz2027",
+        "Desejos",
+        "AnoNovo",
+        "Natureza",
+        "Magia"
+      ],
+      "fontes": [
+        "https://later.com/blog/instagram-reels-trends/",
+        "https://trends.google.com/trending?geo=BR&hours=24"
+      ],
+      "gancho_2s": "Ele soprou o dente de leão.",
+      "roteiro": [
+        "Ele soprou o dente de leão.",
+        "As sementes subiram juntas.",
+        "E escreveram o ano no céu!"
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. Um pedido bem pequeno. Ele soprou o dente de leão. As sementes subiram juntas. E escreveram o ano no céu! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+    },
+    {
+      "id": "20270101-04-tt1",
+      "arquivo": "GS_20270101_04_tt1.mp4",
+      "titulo": "O pão que não queria acordar",
+      "destino": "tiktok",
+      "conta": "@GiroSoltoOficial",
+      "infantil": false,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "Eu no primeiro dia do ano. 🍞😴\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#PrimeiroDiaDoAno #Preguica #HumorBrasileiro #Torrada #BomDia",
+      "hashtags": [
+        "#PrimeiroDiaDoAno",
+        "#Preguica",
+        "#HumorBrasileiro",
+        "#Torrada",
+        "#BomDia"
+      ],
+      "tags": [
+        "PrimeiroDiaDoAno",
+        "Preguica",
+        "HumorBrasileiro",
+        "Torrada",
+        "BomDia"
+      ],
+      "fontes": [
+        "https://www.gettktrends.com/tiktok-trends/br",
+        "https://trends.google.com/trending?geo=BR&hours=24"
+      ],
+      "gancho_2s": "Quem desligou a torradeira?",
+      "roteiro": [
+        "Quem desligou a torradeira?",
+        "O pão espiou a cozinha.",
+        "E voltou pra cama!"
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. O pão que não queria acordar. Quem desligou a torradeira? O pão espiou a cozinha. E voltou pra cama! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+    },
+    {
+      "id": "20270101-04-tt2",
+      "arquivo": "GS_20270101_04_tt2.mp4",
+      "titulo": "Corrida na areia",
+      "destino": "tiktok",
+      "conta": "@GiroSoltoOficial",
+      "infantil": false,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "A estratégia mais folgada da praia. 🦀🐌\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#Caranguejo #Praia #Corrida #Verao #Comedia",
+      "hashtags": [
+        "#Caranguejo",
+        "#Praia",
+        "#Corrida",
+        "#Verao",
+        "#Comedia"
+      ],
+      "tags": [
+        "Caranguejo",
+        "Praia",
+        "Corrida",
+        "Verao",
+        "Comedia"
+      ],
+      "fontes": [
+        "https://www.veedio.co/trending/tiktok/ai-animals",
+        "https://trends.google.com/trending?geo=BR&hours=24"
+      ],
+      "gancho_2s": "O caranguejo largou na frente.",
+      "roteiro": [
+        "O caranguejo largou na frente.",
+        "O rival nem se mexeu.",
+        "Pegou carona no campeão!"
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. Corrida na areia. O caranguejo largou na frente. O rival nem se mexeu. Pegou carona no campeão! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+    },
+    {
+      "id": "20270101-04-tt3",
+      "arquivo": "GS_20270101_04_tt3.mp4",
+      "titulo": "A primeira foto",
+      "destino": "tiktok",
+      "conta": "@GiroSoltoOficial",
+      "infantil": false,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "Marca quem sempre entra na foto sem avisar. 🐸📸\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#FotoEmGrupo #Sapo #Fotografia #Bastidores #Humor",
+      "hashtags": [
+        "#FotoEmGrupo",
+        "#Sapo",
+        "#Fotografia",
+        "#Bastidores",
+        "#Humor"
+      ],
+      "tags": [
+        "FotoEmGrupo",
+        "Sapo",
+        "Fotografia",
+        "Bastidores",
+        "Humor"
+      ],
+      "fontes": [
+        "https://www.veedio.co/trending/tiktok/ai-animals",
+        "https://trends.google.com/trending?geo=BR&hours=24"
+      ],
+      "gancho_2s": "Por que a foto saiu verde?",
+      "roteiro": [
+        "Por que a foto saiu verde?",
+        "A câmera piscou de novo.",
+        "O sapo tava na lente!"
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. A primeira foto. Por que a foto saiu verde? A câmera piscou de novo. O sapo tava na lente! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+    },
+    {
+      "id": "20270101-04-tt4",
+      "arquivo": "GS_20270101_04_tt4.mp4",
+      "titulo": "A dança do milho",
+      "destino": "tiktok",
+      "conta": "@GiroSoltoOficial",
+      "infantil": false,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "A festa continua até no prato. 🌽🕺\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#Dancinha #Festa #HumorBR #Milho #Ritmo",
+      "hashtags": [
+        "#Dancinha",
+        "#Festa",
+        "#HumorBR",
+        "#Milho",
+        "#Ritmo"
+      ],
+      "tags": [
+        "Dancinha",
+        "Festa",
+        "HumorBR",
+        "Milho",
+        "Ritmo"
+      ],
+      "fontes": [
+        "https://www.gettktrends.com/tiktok-trends/br",
+        "https://trends.google.com/trending?geo=BR&hours=24"
+      ],
+      "gancho_2s": "A espiga começou a dançar.",
+      "roteiro": [
+        "A espiga começou a dançar.",
+        "Cada grão pegou o ritmo.",
+        "E virou uma pista de dança!"
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. A dança do milho. A espiga começou a dançar. Cada grão pegou o ritmo. E virou uma pista de dança! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+    },
+    {
+      "id": "20270101-04-tt5",
+      "arquivo": "GS_20270101_04_tt5.mp4",
+      "titulo": "O buraco no chão",
+      "destino": "tiktok",
+      "conta": "@GiroSoltoOficial",
+      "infantil": false,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "Olha a volta da bolinha. 🌀🪩\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#IlusaoDeOtica #Loop #Satisfatorio #Portal #Arte3D",
+      "hashtags": [
+        "#IlusaoDeOtica",
+        "#Loop",
+        "#Satisfatorio",
+        "#Portal",
+        "#Arte3D"
+      ],
+      "tags": [
+        "IlusaoDeOtica",
+        "Loop",
+        "Satisfatorio",
+        "Portal",
+        "Arte3D"
+      ],
+      "fontes": [
+        "https://www.veedio.co/trending/tiktok",
+        "https://trends.google.com/trending?geo=BR&hours=24"
+      ],
+      "gancho_2s": "Isso é um buraco?",
+      "roteiro": [
+        "Isso é um buraco?",
+        "A bolinha caiu lá dentro.",
+        "E saiu do próprio reflexo!"
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. O buraco no chão. Isso é um buraco? A bolinha caiu lá dentro. E saiu do próprio reflexo! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+    },
+    {
+      "id": "20270101-04-yt1",
+      "arquivo": "GS_20270101_04_yt1.mp4",
+      "titulo": "O arco de Zumbidu | Turma Zumbidu",
+      "destino": "youtube_shorts",
+      "conta": "Turma Zumbidu",
+      "infantil": true,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "Um arco de cores com Zumbidu! 🌈🐧\nTurma Zumbidu 🐧\nAnimação original criada com auxílio de IA.\n#TurmaZumbidu #ArcoIris #Cores #Pinguim #Shorts",
+      "hashtags": [
+        "#TurmaZumbidu",
+        "#ArcoIris",
+        "#Cores",
+        "#Pinguim",
+        "#Shorts"
+      ],
+      "tags": [
+        "TurmaZumbidu",
+        "ArcoIris",
+        "Cores",
+        "Pinguim",
+        "Shorts"
+      ],
+      "fontes": [
+        "https://www.youtube.com/channel/UCQKOIkxdbj-xZjy54-t0vwQ"
+      ],
+      "gancho_2s": "Zumbidu levanta as asas.",
+      "roteiro": [
+        "Zumbidu levanta as asas.",
+        "Um arco colorido se desenha.",
+        "As cores voltam às pontas das asas."
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. O arco de Zumbidu. Zumbidu levanta as asas. Um arco colorido se desenha. As cores voltam às pontas das asas. Sem texto, música ou voz. Efeitos infantis a cada gesto.",
+      "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
+    },
+    {
+      "id": "20270101-04-yt2",
+      "arquivo": "GS_20270101_04_yt2.mp4",
+      "titulo": "O pescoço de Gigi | Turma Zumbidu",
+      "destino": "youtube_shorts",
+      "conta": "Turma Zumbidu",
+      "infantil": true,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "Sobe e desce com a Gigi. 🦒💛\nTurma Zumbidu 🐧\nAnimação original criada com auxílio de IA.\n#TurmaZumbidu #Girafa #Tamanhos #Movimento #Shorts",
+      "hashtags": [
+        "#TurmaZumbidu",
+        "#Girafa",
+        "#Tamanhos",
+        "#Movimento",
+        "#Shorts"
+      ],
+      "tags": [
+        "TurmaZumbidu",
+        "Girafa",
+        "Tamanhos",
+        "Movimento",
+        "Shorts"
+      ],
+      "fontes": [
+        "https://www.youtube.com/channel/UCQKOIkxdbj-xZjy54-t0vwQ"
+      ],
+      "gancho_2s": "Gigi estica o pescoço.",
+      "roteiro": [
+        "Gigi estica o pescoço.",
+        "Aparecem manchas em sequência.",
+        "Gigi encolhe e pisca."
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. O pescoço de Gigi. Gigi estica o pescoço. Aparecem manchas em sequência. Gigi encolhe e pisca. Sem texto, música ou voz. Efeitos infantis a cada gesto.",
+      "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
+    },
+    {
+      "id": "20270101-04-yt3",
+      "arquivo": "GS_20270101_04_yt3.mp4",
+      "titulo": "Bento e as folhas | Turma Zumbidu",
+      "destino": "youtube_shorts",
+      "conta": "Turma Zumbidu",
+      "infantil": true,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "Pulos macios com Bento. 🐸🍃\nTurma Zumbidu 🐧\nAnimação original criada com auxílio de IA.\n#TurmaZumbidu #Sapo #Lago #Pulos #Shorts",
+      "hashtags": [
+        "#TurmaZumbidu",
+        "#Sapo",
+        "#Lago",
+        "#Pulos",
+        "#Shorts"
+      ],
+      "tags": [
+        "TurmaZumbidu",
+        "Sapo",
+        "Lago",
+        "Pulos",
+        "Shorts"
+      ],
+      "fontes": [
+        "https://www.youtube.com/channel/UCQKOIkxdbj-xZjy54-t0vwQ"
+      ],
+      "gancho_2s": "Bento se agacha.",
+      "roteiro": [
+        "Bento se agacha.",
+        "Pula entre três folhas.",
+        "Cada folha afunda e sobe."
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. Bento e as folhas. Bento se agacha. Pula entre três folhas. Cada folha afunda e sobe. Sem texto, música ou voz. Efeitos infantis a cada gesto.",
+      "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
+    },
+    {
+      "id": "20270101-04-yt4",
+      "arquivo": "GS_20270101_04_yt4.mp4",
+      "titulo": "A tromba de Teca | Turma Zumbidu",
+      "destino": "youtube_shorts",
+      "conta": "Turma Zumbidu",
+      "infantil": true,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "Brincadeira de água com Teca. 🐘💧\nTurma Zumbidu 🐧\nAnimação original criada com auxílio de IA.\n#TurmaZumbidu #Elefante #Agua #Fonte #Shorts",
+      "hashtags": [
+        "#TurmaZumbidu",
+        "#Elefante",
+        "#Agua",
+        "#Fonte",
+        "#Shorts"
+      ],
+      "tags": [
+        "TurmaZumbidu",
+        "Elefante",
+        "Agua",
+        "Fonte",
+        "Shorts"
+      ],
+      "fontes": [
+        "https://www.youtube.com/channel/UCQKOIkxdbj-xZjy54-t0vwQ"
+      ],
+      "gancho_2s": "Teca curva a tromba.",
+      "roteiro": [
+        "Teca curva a tromba.",
+        "Um jato de água faz uma fonte.",
+        "Gotas brilham como diamantes."
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. A tromba de Teca. Teca curva a tromba. Um jato de água faz uma fonte. Gotas brilham como diamantes. Sem texto, música ou voz. Efeitos infantis a cada gesto.",
+      "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
+    },
+    {
+      "id": "20270101-04-yt5",
+      "arquivo": "GS_20270101_04_yt5.mp4",
+      "titulo": "O topete de Pipo | Turma Zumbidu",
+      "destino": "youtube_shorts",
+      "conta": "Turma Zumbidu",
+      "infantil": true,
+      "conteudo_ia": true,
+      "estado": "pendente",
+      "legenda": "Um leque de penas para o Pipo. 🐥🪶\nTurma Zumbidu 🐧\nAnimação original criada com auxílio de IA.\n#TurmaZumbidu #Pintinho #Penas #Cores #Shorts",
+      "hashtags": [
+        "#TurmaZumbidu",
+        "#Pintinho",
+        "#Penas",
+        "#Cores",
+        "#Shorts"
+      ],
+      "tags": [
+        "TurmaZumbidu",
+        "Pintinho",
+        "Penas",
+        "Cores",
+        "Shorts"
+      ],
+      "fontes": [
+        "https://www.youtube.com/channel/UCQKOIkxdbj-xZjy54-t0vwQ"
+      ],
+      "gancho_2s": "Pipo balança o topete.",
+      "roteiro": [
+        "Pipo balança o topete.",
+        "Penas de três cores se abrem em leque.",
+        "As penas se fecham outra vez."
+      ],
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. O topete de Pipo. Pipo balança o topete. Penas de três cores se abrem em leque. As penas se fecham outra vez. Sem texto, música ou voz. Efeitos infantis a cada gesto.",
+      "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
+    }
+  ]
+}
