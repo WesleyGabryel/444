@@ -120,7 +120,7 @@
       "conta": "@GiroSoltoOficial",
       "infantil": false,
       "conteudo_ia": true,
-      "estado": "enviando",
+      "estado": "publicado",
       "legenda": "O verão brasileiro pediu reforço. ☀️🧊\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#Verao #Calor #HumorBR #Sol #FimDeAno",
       "hashtags": [
         "#Verao",
@@ -146,7 +146,8 @@
         "O gelo trouxe um ventilador.",
         "Agora o sol tá de cachecol!"
       ],
-      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. Um calor de derreter. O sol pediu gelo. O gelo trouxe um ventilador. Agora o sol tá de cachecol! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. Um calor de derreter. O sol pediu gelo. O gelo trouxe um ventilador. Agora o sol tá de cachecol! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa.",
+      "confirmacao": "https://www.instagram.com/reel/Dhoe5MlMtUl/"
     },
     {
       "id": "20261231-20-ig5",
@@ -545,5 +546,5 @@
       "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
     }
   ],
-  "proximo_id": "20261231-20-ig4"
+  "proximo_id": "20261231-20-ig5"
 }
