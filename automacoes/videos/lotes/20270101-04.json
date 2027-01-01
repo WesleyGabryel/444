@@ -1,5 +1,5 @@
 {
-  "proximo_id": "20270101-04-yt5",
+  "proximo_id": null,
   "horario": "2027-01-01T04:00:00-04:00",
   "videos": [
     {
@@ -528,7 +528,7 @@
       "conta": "Turma Zumbidu",
       "infantil": true,
       "conteudo_ia": true,
-      "estado": "enviando",
+      "estado": "publicado",
       "legenda": "Um leque de penas para o Pipo. 🐥🪶\nTurma Zumbidu 🐧\nAnimação original criada com auxílio de IA.\n#TurmaZumbidu #Pintinho #Penas #Cores #Shorts",
       "hashtags": [
         "#TurmaZumbidu",
@@ -554,7 +554,8 @@
         "As penas se fecham outra vez."
       ],
       "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. O topete de Pipo. Pipo balança o topete. Penas de três cores se abrem em leque. As penas se fecham outra vez. Sem texto, música ou voz. Efeitos infantis a cada gesto.",
-      "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
+      "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ",
+      "confirmacao": "https://youtube.com/shorts/ICR5K8Iz2jA"
     }
   ]
 }
