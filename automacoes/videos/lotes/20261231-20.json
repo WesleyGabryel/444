@@ -9,7 +9,7 @@
       "conta": "@GiroSoltoOficial",
       "infantil": false,
       "conteudo_ia": true,
-      "estado": "enviando",
+      "estado": "publicado",
       "legenda": "O salto da ceia direto pro mar. 🍇🌊\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#Uva #Reveillon #HumorBrasileiro #Ceia #Animacao3D",
       "hashtags": [
         "#Uva",
@@ -35,7 +35,8 @@
         "Na hora da contagem, ela pulou.",
         "E foi passar a virada na praia!"
       ],
-      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. A última uva. Faltava só uma uva. Na hora da contagem, ela pulou. E foi passar a virada na praia! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. A última uva. Faltava só uma uva. Na hora da contagem, ela pulou. E foi passar a virada na praia! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa.",
+      "confirmacao": "https://www.instagram.com/reel/DhoeL3LpHGP/"
     },
     {
       "id": "20261231-20-ig2",
@@ -542,5 +543,5 @@
       "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
     }
   ],
-  "proximo_id": "20261231-20-ig1"
+  "proximo_id": "20261231-20-ig2"
 }
