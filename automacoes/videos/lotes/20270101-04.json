@@ -1,5 +1,5 @@
 {
-  "proximo_id": "20270101-04-tt5",
+  "proximo_id": "20270101-04-yt5",
   "horario": "2027-01-01T04:00:00-04:00",
   "videos": [
     {
@@ -343,7 +343,7 @@
       "conta": "@GiroSoltoOficial",
       "infantil": false,
       "conteudo_ia": true,
-      "estado": "enviando",
+      "estado": "publicado",
       "legenda": "Olha a volta da bolinha. 🌀🪩\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#IlusaoDeOtica #Loop #Satisfatorio #Portal #Arte3D",
       "hashtags": [
         "#IlusaoDeOtica",
@@ -369,7 +369,8 @@
         "A bolinha caiu lá dentro.",
         "E saiu do próprio reflexo!"
       ],
-      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. O buraco no chão. Isso é um buraco? A bolinha caiu lá dentro. E saiu do próprio reflexo! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. O buraco no chão. Isso é um buraco? A bolinha caiu lá dentro. E saiu do próprio reflexo! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa.",
+      "confirmacao": "https://www.tiktok.com/@girosoltooficial/video/7725750761686322440"
     },
     {
       "id": "20270101-04-yt1",
