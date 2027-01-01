@@ -1,5 +1,5 @@
 {
-  "proximo_id": "20270101-04-yt4",
+  "proximo_id": "20270101-04-tt5",
   "horario": "2027-01-01T04:00:00-04:00",
   "videos": [
     {
@@ -490,7 +490,7 @@
       "conta": "Turma Zumbidu",
       "infantil": true,
       "conteudo_ia": true,
-      "estado": "enviando",
+      "estado": "publicado",
       "legenda": "Brincadeira de água com Teca. 🐘💧\nTurma Zumbidu 🐧\nAnimação original criada com auxílio de IA.\n#TurmaZumbidu #Elefante #Agua #Fonte #Shorts",
       "hashtags": [
         "#TurmaZumbidu",
@@ -516,7 +516,8 @@
         "Gotas brilham como diamantes."
       ],
       "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. A tromba de Teca. Teca curva a tromba. Um jato de água faz uma fonte. Gotas brilham como diamantes. Sem texto, música ou voz. Efeitos infantis a cada gesto.",
-      "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
+      "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ",
+      "confirmacao": "https://youtube.com/shorts/hzEB6MyRNuo"
     },
     {
       "id": "20270101-04-yt5",
