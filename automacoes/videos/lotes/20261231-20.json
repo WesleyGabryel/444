@@ -46,7 +46,7 @@
       "conta": "@GiroSoltoOficial",
       "infantil": false,
       "conteudo_ia": true,
-      "estado": "enviando",
+      "estado": "publicado",
       "legenda": "Quem deixou esse novelo no céu? 🐈🌙\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#Gato #Lua #HumorFelino #Virada #Animacao",
       "hashtags": [
         "#Gato",
@@ -72,7 +72,8 @@
         "Deu uma patada na lua.",
         "E desenrolou a noite inteira!"
       ],
-      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. O gato e a Lua. O gato jurou que era lã. Deu uma patada na lua. E desenrolou a noite inteira! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. O gato e a Lua. O gato jurou que era lã. Deu uma patada na lua. E desenrolou a noite inteira! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa.",
+      "confirmacao": "https://www.instagram.com/reel/Dhoeb6ph5qI/"
     },
     {
       "id": "20261231-20-ig3",
@@ -543,5 +544,5 @@
       "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
     }
   ],
-  "proximo_id": "20261231-20-ig2"
+  "proximo_id": "20261231-20-ig3"
 }
