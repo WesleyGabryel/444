@@ -1,5 +1,5 @@
 {
-  "proximo_id": "20270101-04-tt2",
+  "proximo_id": "20270101-04-ig3",
   "horario": "2027-01-01T04:00:00-04:00",
   "videos": [
     {
@@ -229,7 +229,7 @@
       "conta": "@GiroSoltoOficial",
       "infantil": false,
       "conteudo_ia": true,
-      "estado": "enviando",
+      "estado": "publicado",
       "legenda": "A estratégia mais folgada da praia. 🦀🐌\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#Caranguejo #Praia #Corrida #Verao #Comedia",
       "hashtags": [
         "#Caranguejo",
@@ -255,7 +255,8 @@
         "O rival nem se mexeu.",
         "Pegou carona no campeão!"
       ],
-      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. Corrida na areia. O caranguejo largou na frente. O rival nem se mexeu. Pegou carona no campeão! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. Corrida na areia. O caranguejo largou na frente. O rival nem se mexeu. Pegou carona no campeão! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa.",
+      "confirmacao": "https://www.tiktok.com/@girosoltooficial/video/7725747554163461428"
     },
     {
       "id": "20270101-04-tt3",
