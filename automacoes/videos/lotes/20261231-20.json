@@ -305,7 +305,7 @@
       "conta": "@GiroSoltoOficial",
       "infantil": false,
       "conteudo_ia": true,
-      "estado": "enviando",
+      "estado": "publicado",
       "legenda": "O céu também entrou na festa. ☁️🎉\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#Confete #Festa #Espirro #AnoNovo #HumorBR",
       "hashtags": [
         "#Confete",
@@ -331,7 +331,8 @@
         "Prendeu o ar mais um pouco.",
         "E fez chover confete!"
       ],
-      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. Tá chovendo confete. A nuvem tentou espirrar. Prendeu o ar mais um pouco. E fez chover confete! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. Tá chovendo confete. A nuvem tentou espirrar. Prendeu o ar mais um pouco. E fez chover confete! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa.",
+      "confirmacao": "https://www.tiktok.com/@girosoltooficial/video/7725626784951127348"
     },
     {
       "id": "20261231-20-tt5",
@@ -550,5 +551,5 @@
       "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
     }
   ],
-  "proximo_id": "20261231-20-tt4"
+  "proximo_id": "20261231-20-tt5"
 }
