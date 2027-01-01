@@ -268,7 +268,7 @@
       "conta": "@GiroSoltoOficial",
       "infantil": false,
       "conteudo_ia": true,
-      "estado": "enviando",
+      "estado": "publicado",
       "legenda": "Tudo pronto pro abraço da virada. 🌵💚\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#Cacto #Abraco #ViradaDoAno #Fofo #Comedia",
       "hashtags": [
         "#Cacto",
@@ -294,7 +294,8 @@
         "Ele arrumou uma solução.",
         "Vestiu uma almofada!"
       ],
-      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. Abraço de meia-noite. Ninguém abraçou o cacto. Ele arrumou uma solução. Vestiu uma almofada! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. Abraço de meia-noite. Ninguém abraçou o cacto. Ele arrumou uma solução. Vestiu uma almofada! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa.",
+      "confirmacao": "https://www.tiktok.com/@girosoltooficial/video/7725626441114619137"
     },
     {
       "id": "20261231-20-tt4",
@@ -549,5 +550,5 @@
       "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
     }
   ],
-  "proximo_id": "20261231-20-tt3"
+  "proximo_id": "20261231-20-tt4"
 }
