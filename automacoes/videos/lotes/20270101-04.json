@@ -1,5 +1,5 @@
 {
-  "proximo_id": "20270101-04-ig4",
+  "proximo_id": "20270101-04-ig5",
   "horario": "2027-01-01T04:00:00-04:00",
   "videos": [
     {
@@ -121,7 +121,7 @@
       "conta": "@GiroSoltoOficial",
       "infantil": false,
       "conteudo_ia": true,
-      "estado": "enviando",
+      "estado": "publicado",
       "legenda": "Quem mais viaja com a casa inteira? 🐶🧳\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#Ferias #Cachorro #Viagem #HumorPet #Verao",
       "hashtags": [
         "#Ferias",
@@ -147,7 +147,8 @@
         "O zíper abriu um pouquinho.",
         "O cachorro já fez as malas!"
       ],
-      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. O segredo da mala. Essa mala tá pulando sozinha. O zíper abriu um pouquinho. O cachorro já fez as malas! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. O segredo da mala. Essa mala tá pulando sozinha. O zíper abriu um pouquinho. O cachorro já fez as malas! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa.",
+      "confirmacao": "https://www.instagram.com/reel/DhpV7RjzyiO/"
     },
     {
       "id": "20270101-04-ig5",
