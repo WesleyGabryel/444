@@ -1,5 +1,5 @@
 {
-  "proximo_id": "20270101-04-tt4",
+  "proximo_id": "20270101-04-ig5",
   "horario": "2027-01-01T04:00:00-04:00",
   "videos": [
     {
@@ -305,7 +305,7 @@
       "conta": "@GiroSoltoOficial",
       "infantil": false,
       "conteudo_ia": true,
-      "estado": "enviando",
+      "estado": "publicado",
       "legenda": "A festa continua até no prato. 🌽🕺\nCurta e siga @girosoltooficial para mais cenas impossíveis!\nAnimação original criada com auxílio de IA.\n#Dancinha #Festa #HumorBR #Milho #Ritmo",
       "hashtags": [
         "#Dancinha",
@@ -331,7 +331,8 @@
         "Cada grão pegou o ritmo.",
         "E virou uma pista de dança!"
       ],
-      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. A dança do milho. A espiga começou a dançar. Cada grão pegou o ritmo. E virou uma pista de dança! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa."
+      "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. A dança do milho. A espiga começou a dançar. Cada grão pegou o ritmo. E virou uma pista de dança! Voz brasileira com as três falas legendadas, sons de ação e corte na surpresa.",
+      "confirmacao": "https://www.tiktok.com/@girosoltooficial/video/7725749553198107956"
     },
     {
       "id": "20270101-04-tt5",
