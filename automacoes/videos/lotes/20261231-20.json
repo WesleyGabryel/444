@@ -453,7 +453,7 @@
       "conta": "Turma Zumbidu",
       "infantil": true,
       "conteudo_ia": true,
-      "estado": "enviando",
+      "estado": "publicado",
       "legenda": "Quantas flores se abriram? 🐝🌼\nTurma Zumbidu 🐧\nAnimação original criada com auxílio de IA.\n#TurmaZumbidu #Abelha #Flores #Jardim #Shorts",
       "hashtags": [
         "#TurmaZumbidu",
@@ -480,7 +480,6 @@
       ],
       "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. Bia e o jardim. Bia voa entre botões fechados. Cada toque abre uma flor. O jardim balança inteiro. Sem texto, música ou voz. Efeitos infantis a cada gesto.",
       "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ",
-      "motivo": "Arquivo entregue ao Studio como privado; verificação inicial em andamento; não reenviar.",
       "confirmacao": "https://youtube.com/shorts/wLTSGEvKXd0"
     },
     {
@@ -556,5 +555,5 @@
       "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
     }
   ],
-  "proximo_id": "20261231-20-yt3"
+  "proximo_id": "20261231-20-yt4"
 }
