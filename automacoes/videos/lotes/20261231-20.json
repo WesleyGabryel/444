@@ -416,7 +416,7 @@
       "conta": "Turma Zumbidu",
       "infantil": true,
       "conteudo_ia": true,
-      "estado": "enviando",
+      "estado": "publicado",
       "legenda": "Um banho cheio de bolhas. 🐧🫧\nTurma Zumbidu 🐧\nAnimação original criada com auxílio de IA.\n#TurmaZumbidu #Banho #Bolhas #Pinguim #Shorts",
       "hashtags": [
         "#TurmaZumbidu",
@@ -443,7 +443,6 @@
       ],
       "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. O banho do Zumbidu. Zumbidu se equilibra em uma banheira. Bolhas sobem e estouram. A espuma vira uma coroa. Sem texto, música ou voz. Efeitos infantis a cada gesto.",
       "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ",
-      "motivo": "Arquivo entregue ao Studio como privado; verificação inicial em andamento; não reenviar.",
       "confirmacao": "https://youtube.com/shorts/AJWZG8BB8xA"
     },
     {
@@ -555,5 +554,5 @@
       "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
     }
   ],
-  "proximo_id": "20261231-20-yt2"
+  "proximo_id": "20261231-20-yt3"
 }
