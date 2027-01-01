@@ -1,5 +1,5 @@
 {
-  "proximo_id": "20270101-04-yt1",
+  "proximo_id": "20270101-04-ig3",
   "horario": "2027-01-01T04:00:00-04:00",
   "videos": [
     {
@@ -373,7 +373,7 @@
       "conta": "Turma Zumbidu",
       "infantil": true,
       "conteudo_ia": true,
-      "estado": "enviando",
+      "estado": "publicado",
       "legenda": "Um arco de cores com Zumbidu! 🌈🐧\nTurma Zumbidu 🐧\nAnimação original criada com auxílio de IA.\n#TurmaZumbidu #ArcoIris #Cores #Pinguim #Shorts",
       "hashtags": [
         "#TurmaZumbidu",
@@ -399,7 +399,8 @@
         "As cores voltam às pontas das asas."
       ],
       "prompt_astra_6_3_ultra": "Vertical UHD 2160x3840 60fps, plano contínuo 3D com câmera suave, volumetria, iluminação lateral, física expressiva. O arco de Zumbidu. Zumbidu levanta as asas. Um arco colorido se desenha. As cores voltam às pontas das asas. Sem texto, música ou voz. Efeitos infantis a cada gesto.",
-      "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ"
+      "canal_id": "UCQKOIkxdbj-xZjy54-t0vwQ",
+      "confirmacao": "https://youtube.com/shorts/ku534AWZxVI"
     },
     {
       "id": "20270101-04-yt2",
